@@ -28,7 +28,7 @@
     "@tanstack/react-router": "^1.171.0",
     "@tmcw/togeojson": "^7.1.4",
     "axios": "^1.21.1",
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.3",
     "jotai": "^3.0.2",
     "leaflet": "^1.9.4",
     "leaflet.fullscreen": "4.0.0",
