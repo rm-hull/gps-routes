@@ -27,7 +27,7 @@
     "@shikijs/themes": "4.6.1",
     "@tanstack/react-router": "^1.171.0",
     "@tmcw/togeojson": "^7.1.4",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "framer-motion": "^15.0.3",
     "jotai": "^3.0.2",
     "leaflet": "^1.9.4",
